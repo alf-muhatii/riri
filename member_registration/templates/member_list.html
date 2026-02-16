@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap table · name, member, phone, email</title>
+  <!-- Bootstrap 5 CSS (light CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <style>
+    table{
+      width: 700px;
+      height: 400px;
+
+    }
+    .green{background-color: #0d6efd;
+      border-radius: 20px;
+
+    }
+    body {
+      background: linear-gradient(145deg, #f8fafc 0%, #eef2f5 100%);
+      padding: 1.5rem;
+    }
+    .table-wrapper {
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+    .card-header {
+      background-color: #fff4e6;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="left">
+  <div class="container">
+    <div class="table-wrapper">
+      <!-- simple card to lift the table – optional but clean -->
+<!--      <div class="card shadow-lg border-0 rounded-4">-->
+<!--        <div class="card-header bg-white py-3 rounded-top-4 border-bottom">-->
+<!--          <h5 class="mb-0 fw-semibold text-dark">-->
+<!--            <i class="bi bi-people-fill me-2"></i> Team members — six random profiles-->
+<!--          </h5>-->
+<!--          <p class="text-muted small mt-1 mb-0">4 columns: name · membership · phone · email</p>-->
+<!--        </div>-->
+
+        <div class="card-body p-0 p-md-1">
+          <!-- BOOTSTRAP TABLE – four columns, six rows with random examples -->
+          <div class="table-responsive">
+            <table class="green">
+<!--            <table class="table table-hover table-striped align-middle mb-0">-->
+<!--              <thead class="table-light">-->
+                <tr>
+                  <th scope="col" class="ps-4">#</th>
+                  <th scope="col">Name</th>
+                  <th scope="col">Member</th>      <!-- member column -->
+                  <th scope="col">Phone</th>
+                  <th scope="col">Email</th>
+                </tr>
+<!--              </thead>-->
+              <tbody>
+                <!-- 1 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">1</th>
+                  <td class="fw-medium">Liam Chen</td>
+                  <td><span class="badge bg-success-subtle text-success-emphasis px-3 py-2 rounded-pill">No.1</span></td>
+                  <td>+1 (415) 555‑9812</td>
+                  <td>liam.chen@example.com</td>
+                </tr>
+                <!-- 2 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">2</th>
+                  <td>Zara Kapoor</td>
+                  <td><span class="badge bg-warning-subtle text-warning-emphasis px-3 py-2 rounded-pill">No.2</span></td>
+                  <td>+44 20 7946 2357</td>
+                  <td>z.kapoor@example.co.uk</td>
+                </tr>
+                <!-- 3 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">3</th>
+                  <td>Mateo Rivera</td>
+                  <td><span class="badge bg-info-subtle text-info-emphasis px-3 py-2 rounded-pill">No.3</span></td>
+                  <td>+52 55 4321 0987</td>
+                  <td>mateo.r@example.mx</td>
+                </tr>
+                <!-- 4 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">4</th>
+                  <td>Yuki Tanaka</td>
+                  <td><span class="badge bg-primary-subtle text-primary-emphasis px-3 py-2 rounded-pill">No.4</span></td>
+                  <td>+81 90 1234 5678</td>
+                  <td>yuki.tanaka@example.jp</td>
+                </tr>
+                <!-- 5 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">5</th>
+                  <td>Amira Said</td>
+                  <td><span class="badge bg-success-subtle text-success-emphasis px-3 py-2 rounded-pill">No.5</span></td>
+                  <td>+20 112 345 6789</td>
+                  <td>amira.s@example.eg</td>
+                </tr>
+                <!-- 6 · random entry -->
+                <tr>
+                  <th scope="row" class="ps-4 text-secondary">6</th>
+                  <td>Ethan Novak</td>
+                  <td><span class="badge bg-secondary-subtle text-secondary-emphasis px-3 py-2 rounded-pill">No.6</span></td>
+                  <td>+49 30 901820</td>
+                  <td>e.novak@example.de</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="btn-outline-success">BACK</button>
+
+  <!-- optional Bootstrap Icons (just for the header icon, won't break if not loaded) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- (table works perfectly without icons, adds a nice touch) -->
+</body>
+<footer><p>made by muhati @2026</p></footer>
+</html>
